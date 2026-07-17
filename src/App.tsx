@@ -434,6 +434,14 @@ function App() {
           <span className="maker-label">Make By</span>
           <span className="maker-name">Mamon</span>
         </p>
+        <a
+          className="site-link"
+          href="https://imageslicermm.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          imageslicermm.netlify.app
+        </a>
       </footer>
     </div>
   )
